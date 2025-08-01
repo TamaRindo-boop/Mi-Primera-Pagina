@@ -1,0 +1,15 @@
+h1{
+   color:rgb(218, 240, 192);
+    text-align: center;
+    background-color: rgb(161, 184, 207);
+}
+td{
+    color: darkgray;
+    background-color: rgb(192, 233, 233);
+    border-radius: 0px;
+}
+tr{
+    color: rgb(236, 230, 230);
+    background-color: rgb(133, 162, 190);
+    border-radius: 0px;
+}
