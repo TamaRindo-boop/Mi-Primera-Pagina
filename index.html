@@ -1,69 +1,207 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi primera pagina</title>
+    <title>Mi Primera Página Elegante</title>
     <link rel="stylesheet" href="estilos.css">
+    <style>
+        :root {
+            --primary-color: #4a6fa5;
+            --secondary-color: #6b8cae;
+            --accent-color: #ff7e5f;
+            --light-color: #f8f9fa;
+            --dark-color: #343a40;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            /* Manteniendo tus estilos del CSS externo */
+            color: rgb(218, 240, 192);
+            text-align: center;
+            background-color: rgb(161, 184, 207);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: var(--accent-color);
+        }
+        
+        ul {
+            list-style-type: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        
+        ul li {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            font-weight: 500;
+            color: #333;
+        }
+        
+        ul li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+            background-color: var(--light-color);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.9em;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        table thead tr {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        table th, table td {
+            padding: 12px 15px;
+            /* Manteniendo tus estilos del CSS externo */
+            color: darkgray;
+            background-color: rgb(192, 233, 233);
+            border-radius: 0px;
+        }
+        
+        table tbody tr {
+            /* Manteniendo tus estilos del CSS externo */
+            color: rgb(236, 230, 230);
+            background-color: rgb(133, 162, 190);
+            border-radius: 0px;
+        }
+        
+        table tbody tr:nth-of-type(even) {
+            background-color: rgba(133, 162, 190, 0.7);
+        }
+        
+        table tbody tr:last-of-type {
+            border-bottom: 2px solid var(--primary-color);
+        }
+        
+        table tbody tr:hover {
+            background-color: rgba(161, 184, 207, 0.8);
+            color: rgb(218, 240, 192);
+            font-weight: 500;
+        }
+        
+        @media (max-width: 768px) {
+            ul {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+            
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+    </style>
 </head>
 <body>
-    <!-- ul*<li -->
-    <h1>Lista de animales</h1>
-    <ul>
-        <li>Cerdo</li>
-        <li>Perro</li>
-        <li>Gato</li>
-        <li>Caballo</li>
-        <li>Borrego</li>
-        <li>Chango</li>
-        <li>No se</li>
-        <li>Burro</li>
-        <li>Ariana</li>
-        <li>Travis</li>
-    </ul>
-    <h2>Tablas a la pagina</h2>
-    <table>
-        <tr>
-            <td>Nombre</td>
-            <td>Apellidos</td>
-            <td>Telefono</td>
-            <td>Correo</td>
-        </tr>
-      
-        <tr>
-            <td>Mayela</td>
-            <td>Hernandez</td>
-            <td>4495874443</td>
-            <td>mayea@gmail.com</td>
-        </tr>
- 
-        <tr>
-            <td>Diego</td>
-            <td>Garza</td>
-            <td>4491234563</td>
-            <td>deigo@gmail.com</td>
-        </tr>
-       
-        <tr>
-            <td>Ayde</td>
-            <td>Rosales</td>
-            <td>4492732345</td>
-            <td>ayde@gmail.com</td>
-        </tr>
-      
-        <tr>
-            <td>Angel</td>
-            <td>Hernandez</td>
-            <td>4498765634</td>
-            <td>angel@gmail.com</td>
-        </tr>
+    <div class="container">
+        <h1>Lista de Animales</h1>
+        <ul>
+            <li>Cerdo</li>
+            <li>Perro</li>
+            <li>Gato</li>
+            <li>Caballo</li>
+            <li>Borrego</li>
+            <li>Chango</li>
+            <li>Pájaro</li>
+            <li>Burro</li>
+            <li>Ariana</li>
+            <li>Travis</li>
+        </ul>
         
-        <tr>
-            <td>Octavio</td>
-            <td>Reyes</td>
-            <td>4496753456</td>
-            <td>octavio@gmail.com</td>
-        </tr>
-    </table>
+        <h2>Tablas en la Página</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Apellidos</th>
+                    <th>Teléfono</th>
+                    <th>Correo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Mayela</td>
+                    <td>Hernandez</td>
+                    <td>4495874443</td>
+                    <td>mayea@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>Diego</td>
+                    <td>Garza</td>
+                    <td>4491234563</td>
+                    <td>deigo@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>Ayde</td>
+                    <td>Rosales</td>
+                    <td>4492732345</td>
+                    <td>ayde@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>Angel</td>
+                    <td>Hernandez</td>
+                    <td>4498765634</td>
+                    <td>angel@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>Octavio</td>
+                    <td>Reyes</td>
+                    <td>4496753456</td>
+                    <td>octavio@gmail.com</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 </body>
 </html>
